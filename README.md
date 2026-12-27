@@ -11,11 +11,7 @@ AI 产品 · 增长策略 · 市场与商业化 · 国际传播
 
 ---
 
-## 现在
-
-在字节跳动 **飞书与豆包工作** 做产品市场（2026.05–2026.12），负责官宣内容、产品冷启动与品牌联名；同年在上海交通大学读传播学硕士，方向是智能传播与人机传播。
-
-做过的事大体三类：写能被读完的产品内容、把想法做成点开就能玩的页面、用 AI 把制作流程压短。
+做过的事大体三类：写能被读完的产品内容、把想法做成点开就能玩的页面、用 AI 把制作流程压短。传播学的底子在，习惯站在产品和内容之间那一层做事。
 
 ## 精选作品
 
@@ -50,13 +46,42 @@ AI 产品 · 增长策略 · 市场与商业化 · 国际传播
 </tr>
 </table>
 
-## 内容与传播
+## 更多作品
 
-产品官宣、技术发布、活动与案例库。写过 CodeM 发布、豆包工作官宣、AI 绝活大会等内容项目，每篇保留原文入口：[作品集 · 内容一类 →](https://xu-125.github.io/portfolio/#works)
+产品官宣、技术发布、活动内容，以及 AI 短片与实拍广告。这里放几张封面，原文与成片都在作品集里。
 
-## 影像
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://mp.weixin.qq.com/s/kZgCl9dXXK5ytGEdMtkcmw"><img src="https://raw.githubusercontent.com/Xu-125/portfolio/main/img/covers/codem.jpg" width="100%" alt="CodeM 发布"></a>
+<p><strong>CodeM 发布</strong><br><a href="https://mp.weixin.qq.com/s/kZgCl9dXXK5ytGEdMtkcmw">读原文 →</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://mp.weixin.qq.com/s/YG4UPmy3M-zaJZjFrTSo0w"><img src="https://raw.githubusercontent.com/Xu-125/portfolio/main/img/covers/launch.jpg" width="100%" alt="豆包工作官宣"></a>
+<p><strong>豆包工作官宣</strong><br><a href="https://mp.weixin.qq.com/s/YG4UPmy3M-zaJZjFrTSo0w">读原文 →</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://mp.weixin.qq.com/s/KlpiHeI3dctIUWQSOv5D1g"><img src="https://raw.githubusercontent.com/Xu-125/portfolio/main/img/covers/summit.jpg" width="100%" alt="AI 绝活大会"></a>
+<p><strong>AI 绝活大会</strong><br><a href="https://mp.weixin.qq.com/s/KlpiHeI3dctIUWQSOv5D1g">读原文 →</a></p>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://xu-125.github.io/portfolio/#works"><img src="https://raw.githubusercontent.com/Xu-125/portfolio/main/img/cover-ai-video-sunset-fragrance.jpg" width="100%" alt="AI 短片 · 日落香气"></a>
+<p><strong>AI 短片 · 日落香气</strong><br><a href="https://xu-125.github.io/portfolio/#works">看成片 →</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://xu-125.github.io/portfolio/#works"><img src="https://raw.githubusercontent.com/Xu-125/portfolio/main/img/cover-ai-video-harry-potter.jpg" width="100%" alt="AI 短片 · 魔法世界"></a>
+<p><strong>AI 短片 · 魔法世界</strong><br><a href="https://xu-125.github.io/portfolio/#works">看成片 →</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://xu-125.github.io/portfolio/#works"><img src="https://raw.githubusercontent.com/Xu-125/portfolio/main/img/cover-ai-video-madeleine-secret.jpg" width="100%" alt="AI 短片 · 玛德琳的秘密"></a>
+<p><strong>AI 短片 · 玛德琳的秘密</strong><br><a href="https://xu-125.github.io/portfolio/#works">看成片 →</a></p>
+</td>
+</tr>
+</table>
 
-AI 短片与实拍广告。从创意、脚本、提示词到画面生成、镜头衔接、声音与剪辑；也独立拍过品牌广告。成片按题材收在作品集的影像画廊：[查看影像 →](https://xu-125.github.io/portfolio/#works)
+影像都是从创意、脚本、提示词到画面生成、镜头衔接、声音与剪辑自己做；也独立拍过品牌广告。
 
 ## 实习经历
 
